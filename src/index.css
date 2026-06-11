@@ -1,0 +1,199 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  background-color: black;
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+.animate-slideInRight {
+  animation: slideInRight 0.35s ease-out forwards;
+}
+
+.animate-slideDown {
+  animation: slideDown 0.35s ease-out forwards;
+}
+
+@keyframes slideDownFade {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slideDownFade {
+  animation: slideDownFade 0.35s ease-out forwards;
+}
+
+.animate-fadeUp {
+  animation: fadeUp 0.25s ease-out forwards;
+}
+
+@font-face {
+  font-family: "Samarkan";
+  src: url("./assets/fonts/Samarkan.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+.checkout-input {
+  background: linear-gradient(180deg, #0e0e0e, #090909);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  padding: 0.9rem 1rem;
+  font-size: 0.9rem;
+  color: #fff;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.checkout-input::placeholder {
+  color: rgba(255, 255, 255, 0.35);
+}
+
+.checkout-input:focus {
+  border-color: #f5a524;
+  box-shadow: 0 0 0 1px rgba(245, 165, 36, 0.4);
+  background: #0b0b0b;
+}
+.auth-input {
+  @apply w-full bg-black border border-white/10 rounded-lg px-4 py-3 text-sm 
+  text-white placeholder-gray-500 focus:outline-none focus:border-[#f5a524] 
+  transition;
+}
+
+.auth-button {
+  @apply w-full bg-[#f5a524] text-black py-3 rounded-lg font-semibold 
+  hover:scale-[1.02] transition disabled:opacity-50;
+}
+
+.auth-link {
+  @apply text-[#f5a524] hover:underline cursor-pointer;
+}
+
+.admin-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  color: #ccc;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.admin-link:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #f5a524;
+}
+
+.admin-link.active {
+  background: rgba(245, 165, 36, 0.15);
+  color: #f5a524;
+}
+@media (max-width: 640px) {
+  .swiper-button-next,
+  .swiper-button-prev {
+    width: 36px;
+    height: 36px;
+  }
+
+  .swiper-button-next::after,
+  .swiper-button-prev::after {
+    font-size: 16px;
+  }
+}
+/* FORCE SWIPER ARROWS COLOR */
+.swiper-button-next,
+.swiper-button-prev {
+  color: #f5a524 !important;   /* ← This removes blue */
+}
+
+/* Arrow icon size */
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.2s ease-out;
+}
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    opacity: 0.6;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.animate-slideIn {
+  animation: slideIn 0.25s ease-out;
+}
